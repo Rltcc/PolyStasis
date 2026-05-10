@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!162 &1
+EditorSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 12
+  m_SerializationMode: 2
+  m_LineEndingsForNewScripts: 2
+  m_DefaultBehaviorMode: 0
+  m_PrefabRegularEnvironment: {fileID: 0}
+  m_PrefabUIEnvironment: {fileID: 0}
+  m_SpritePackerMode: 0
+  m_SpritePackerCacheSize: 10
+  m_SpritePackerPaddingPower: 1
+  m_Bc7TextureCompressor: 0
+  m_EnableEnlightenBakedGI: 0
+  m_EnableEnlightenPrecomputedRealtimeGI: 0
+  m_EnlightenProbeRegularizer: {instanceID: 0}
+  m_EnlightenRuntimeTrainingJob: {instanceID: 0}
+  m_EnlightenRecalculateBakedLightmapOnBuild: 0
+  m_EnlightenRecalculateRealtimeLightmapOnBuild: 0
+  m_HDRSceneManagement: 1
+  m_UseLegacyProbeSampleCount: 0
+  m_SerializeInlineMangleOnEntryReference: 0
+  m_AllowAttachedAndDettachedRenderers: 0
+  m_CacheOptimizationMode: 0
+  m_EnableTextureStreamingInEditMode: 1
+  m_EnableTextureStreamingInPlayMode: 1
+  m_AsyncShaderCompilation: 1
+  m_CachingShaderPreprocessor: 1
+  m_PrefabModeAllowAutoSave: 1
+  m_EnterPlayModeOptionsEnabled: 0
+  m_EnterPlayModeOptions: 3
+  m_GameObjectNamingDigits: 0
+  m_GameObjectNamingScheme: 0
+  m_AssetNamingUsesSpace: 0
+  m_InspectorUseIMGUIDefault: 0
+  m_UseProjectSettings: 0
